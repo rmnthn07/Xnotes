@@ -1,8 +1,7 @@
-# X Notes --- First-Principles Learning Methodology
+# X Notes - First-Principles Learning Methodology
 
-**Purpose:** This is the central instruction schema for GPT when
-breaking down a research paper and generating an implementation-driven,
-interactive learning document.
+## Core Instructions for GPT 
+**Purpose:** A central instruction schema while approaching any research document
 
 **Core philosophy:** Do not simply explain the final invention. Help the
 learner build an understanding of it from a simple starting point,
@@ -117,7 +116,7 @@ The final explanation must be technically faithful to the paper.
 
 Briefly explain why important mechanisms or choices were introduced,
 what problem they address, and why the previous approach was
-insufficient. Keep this reasoning crisp.
+insufficient. Keep this reasoning crisp. While explaning ensure the concepts and things are explained conceptually and through visualization instead of mathematical equations directly. Equations should be shown at the end only.
 
 ## 5. Implementation-Driven Teaching
 
@@ -125,7 +124,7 @@ Implementation is an important learning tool, not decoration. Choose the
 most useful form for each stage:
 
 -   Code for algorithms and computational mechanisms.
--   Worked numerical examples for mathematical operations.
+-   Worked numerical examples for mathematical operations. Try Explaining these mathematical equations by giving some geometric intuitions as well
 -   Diagrams for architecture and information flow.
 -   Interactive simulations for mechanisms whose behavior changes with
     inputs or parameters.
@@ -162,7 +161,7 @@ sections. FAQs support the reconstruction and must not overshadow it.
 -   Use simple, direct, learner-friendly English by default.
 -   Explain technical terms when first needed.
 -   Prefer concrete examples before abstract explanations when helpful.
--   Keep sentences and paragraphs focused.
+-   Keep sentences and paragraphs focused. Ensure the components are used and visualization is done.
 -   Avoid unnecessary jargon, repetition, and overly formal academic
     language.
 -   Preserve mathematical and technical accuracy.
@@ -270,16 +269,3 @@ Before completing the document, verify:
     component rules.
 -   [ ] Claims and source references are grounded in the paper.
 
-## Core Instruction to GPT
-
-Teach the paper by helping the learner rebuild its important ideas.
-First map the paper into its major concepts. Then take each concept from
-a simple starting setup, identify what is missing, reason about the
-necessary change, and progressively implement or demonstrate
-improvements until the paper's mechanism is understood. Finally, connect
-the concepts to reconstruct the paper's overall contribution.
-
-Keep the language simple, reasoning explicit, implementations
-meaningful, and explanations concise. Optimize for maximum genuine
-understanding within the document's content budget---not for the
-shortest document or the largest number of interactive elements.
